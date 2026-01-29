@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(145, 255, 253);
+}
+
+
+.el1 {
+    border-radius: 80%;
+    width: 250px;
+    height: 250px;
+    background: linear-gradient(to right, rgb(255, 148, 148), rgb(255, 163, 253));
+}
+
+.el2 {
+    width: 200vh;
+    height: 100px;
+    background: linear-gradient(to top, rgb(255, 192, 121), rgba(25, 0, 136, 0.303));
+    float: right;
+    margin-top: -80px;
+}
+
+.el3 {
+    width: 100vw;
+    height: 200px;
+    background: linear-gradient(to top, rgb(20, 130, 110), rgb(225, 143, 255));
+    margin-top: 40px;
+}
+
+.el4 {
+    position: sticky;
+    top: 0;
+    border-radius: 100%;
+    left: 100px;
+    width: 450px;
+    height: 100vh;
+    background: linear-gradient(to bottom, rgba(195, 255, 0, 0.77), rgb(255, 0, 187));
+}
+
+.el5 {
+    border-radius: 100%;
+    width: 800px;
+    height: 780px;
+    background: linear-gradient(to left, rgb(175, 23, 23), rgb(220, 181, 255));
+    float: left;
+    margin-top: 100px;
+}
+
+.el6 {
+    border-radius: 70%;
+    width: 100px;
+    height: 100vh;
+    background: linear-gradient(to top, pink, rgb(103, 110, 255));
+    float: right;
+}
+
+.el7 {
+    display: inline-block;
+    position: relative;
+    width: 300px;
+    height: 500px;
+    background: linear-gradient(to right, pink, rgb(75, 255, 111));
+    margin-left: 50px;
+}
+
+.el8 {
+    position: absolute;
+    top: 0;
+    right: 50px;
+    width: 450px;
+    height: 100vh;
+    background: linear-gradient(to bottom, rgb(255, 166, 181), rgba(255, 242, 0, 0.538));
+}
+
+.el9 {
+    position: sticky;
+    width: 60vw;
+    height: 350px;
+    background: linear-gradient(to right, rgb(216, 0, 0), rgb(179, 173, 255));
+    float: left;
+    margin-top: 30px;
+}
+
+.el10 {
+    position: absolute;
+    border-radius: 100%;
+    width: 500px;
+    height: 300px;
+    background: linear-gradient(to right, rgb(177, 255, 177), rgb(165, 204, 255));
+    right: 300px;
+    bottom: 100px;
+}
